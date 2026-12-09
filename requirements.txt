@@ -1,0 +1,4 @@
+# Unitree's Python SDK is not on PyPI: install it from source (see README)
+#   git clone https://github.com/unitreerobotics/unitree_sdk2_python && uv pip install -e ./unitree_sdk2_python
+cyclonedds==0.10.2
+numpy
